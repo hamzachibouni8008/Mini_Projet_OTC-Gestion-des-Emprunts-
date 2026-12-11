@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Catalogue — Bibliothèque universitaire</title>
+  <link href="vendor/bootstrap.min.css" rel="stylesheet">
+  <link href="css/styles.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+  <div id="navbar-container"></div>
+  <main class="container pb-5">
+    <div id="flash-zone"></div>
+    <h1 class="h3 mb-3">Catalogue des livres</h1>
+    <form id="search-form" class="row g-2 mb-4">
+      <div class="col-md-6">
+        <input class="form-control" type="search" id="q" name="q" placeholder="Titre ou auteur" maxlength="100">
+      </div>
+      <div class="col-md-4">
+        <select class="form-select" id="categorie" name="categorie" aria-label="Catégorie">
+          <option value="">Toutes les catégories</option>
+        </select>
+      </div>
+      <div class="col-md-2 d-grid">
+        <button class="btn btn-primary" type="submit">Rechercher</button>
+      </div>
+    </form>
+    <div id="catalogue-results"><p class="text-muted">Chargement du catalogue...</p></div>
+  </main>
+  <script src="env.js"></script>
+  <script src="vendor/jquery.min.js"></script>
+  <script src="vendor/bootstrap.bundle.min.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/pages/catalogue.js"></script>
+</body>
+</html>

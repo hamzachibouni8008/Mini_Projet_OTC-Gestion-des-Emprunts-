@@ -1,0 +1,13 @@
+/* Styles complémentaires natifs */
+body {
+  min-height: 100vh;
+}
+
+.navbar-brand {
+  font-weight: 600;
+}
+
+.table td,
+.table th {
+  vertical-align: middle;
+}
